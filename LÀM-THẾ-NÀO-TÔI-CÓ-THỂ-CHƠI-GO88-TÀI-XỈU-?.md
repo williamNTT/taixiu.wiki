@@ -55,7 +55,7 @@ khi bạn đã hoàn thành việc đăng ký tài khoản Go88 của mình. Tà
 
 ## Nạp tiền vào GO88 tài xỉu:
 
-Đầu tiên chính là cách nạp tiền trong Go88 TÀI XỈU, quy trình vô cùng đơn giản và được thực hiện nhanh chóng. Tiến hành như sau:
+Đầu tiên chính là cách nạp tiền trong Go88 [tài xỉu](https://dev-icei.ut.ac.id/), quy trình vô cùng đơn giản và được thực hiện nhanh chóng. Tiến hành như sau:
 Bước 1: Đăng nhập vào cổng game Go88 theo các cách mà người chơi lựa chọn (thông qua ứng dụng tải trên điện thoại hoặc trực tiếp trên website)
 Bước 2: Vào hồ sơ tài khoản của bạn và nhấp vào lệnh “Gửi tiền”
 Bước 3: Chọn một trong các phương thức gửi tiền thuận tiện nhất cho bạn. Hệ thống hỗ trợ nạp qua thẻ cào, ví momo hoặc thẻ ngân hàng hay Internet Banking
