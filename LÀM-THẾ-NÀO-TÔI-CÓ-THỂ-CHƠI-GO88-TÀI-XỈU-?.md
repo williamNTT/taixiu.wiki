@@ -1,6 +1,6 @@
 ## Truy cập vào nhà cái Go88
 
-Để bắt đầu chơi trên hệ thống game [Go88 tài xỉu](https://dev-icei.ut.ac.id/), người chơi chỉ cần truy cập vào Go88 ngay bây giờ. Hiện chúng tôi đang hỗ trợ hai phiên bản phổ biến là Android và IOS. Tùy thuộc vào điện thoại mà bạn đang sử dụng, với phiên bản thích hợp có thể được tải xuống. Ngoài ra, người chơi cũng có thể trải nghiệm chơi thêm các trò chơi trực tuyến khác hiện có trong hệ thống. Dưới đây là các mục hướng dẫn chi tiết hơn cho từng trường hợp cụ thể.
+Để bắt đầu chơi trên hệ thống game [Go88 tài xỉu](https://www.meetrip.to/tai-xiu), người chơi chỉ cần truy cập vào Go88 ngay bây giờ. Hiện chúng tôi đang hỗ trợ hai phiên bản phổ biến là Android và IOS. Tùy thuộc vào điện thoại mà bạn đang sử dụng, với phiên bản thích hợp có thể được tải xuống. Ngoài ra, người chơi cũng có thể trải nghiệm chơi thêm các trò chơi trực tuyến khác hiện có trong hệ thống. Dưới đây là các mục hướng dẫn chi tiết hơn cho từng trường hợp cụ thể.
  
 ### Link tải game bài GO88 bằng hệ điều hành IOS
 
@@ -25,8 +25,8 @@ Người chơi đang muốn trải nghiệm trực tuyến hệ thống cũng c�
 
 ### Cách tải game tài xỉu đổi tiền thật GO88 trên mọi hệ điều hành
 
-Muốn tải [game tài xỉu](https://dev-icei.ut.ac.id/) đổi tiền thật của Go88 về máy thực ra cũng khá là đơn giản. Khi các bạn chỉ cần thực hiện và tuân thủ theo sự hướng dẫn các bước dưới đây. Với những bước tải về và cài đặt App game cơ bản như sau. 
-Bước 1: Mở trình duyệt web và truy cập vào trang chủ tải game tài xỉu đổi tiền thật Go88 tại game68 ([LMHMOD](https://lmhmod.com/)) ngay.
+Muốn tải [game tài xỉu](https://www.meetrip.to/tai-xiu) đổi tiền thật của Go88 về máy thực ra cũng khá là đơn giản. Khi các bạn chỉ cần thực hiện và tuân thủ theo sự hướng dẫn các bước dưới đây. Với những bước tải về và cài đặt App game cơ bản như sau. 
+Bước 1: Mở trình duyệt web và truy cập vào trang chủ tải game tài xỉu đổi tiền thật Go88 tại game68 ngay.
 Bước 2: Tiếp theo là lựa chọn đường link tải game thích hợp với thiết bị đang sử dụng (gồm IOS lẫn Android).
 Bước 3: Cho phép hệ thống bắt đầu tiến hành giải nén dung lượng và xác minh thông tin của ứng dụng. 
 Bước 4: Cuối cùng là chờ đợi App game tài xỉu GO88 được hệ thống tự động cài đặt vào máy, điều này chỉ diễn ra sau vài phút. 
@@ -55,7 +55,7 @@ khi bạn đã hoàn thành việc đăng ký tài khoản Go88 của mình. Tà
 
 ## Nạp tiền vào GO88 tài xỉu:
 
-Đầu tiên chính là cách nạp tiền trong Go88 [tài xỉu](https://dev-icei.ut.ac.id/), quy trình vô cùng đơn giản và được thực hiện nhanh chóng. Tiến hành như sau:
+Đầu tiên chính là cách nạp tiền trong Go88 [tài xỉu](https://www.meetrip.to/tai-xiu), quy trình vô cùng đơn giản và được thực hiện nhanh chóng. Tiến hành như sau:
 Bước 1: Đăng nhập vào cổng game Go88 theo các cách mà người chơi lựa chọn (thông qua ứng dụng tải trên điện thoại hoặc trực tiếp trên website)
 Bước 2: Vào hồ sơ tài khoản của bạn và nhấp vào lệnh “Gửi tiền”
 Bước 3: Chọn một trong các phương thức gửi tiền thuận tiện nhất cho bạn. Hệ thống hỗ trợ nạp qua thẻ cào, ví momo hoặc thẻ ngân hàng hay Internet Banking
